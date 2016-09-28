@@ -6,7 +6,7 @@ The way we did it last year:
 Example:
 
 ```java
-timeTracker = System.currentTimeMillis() + 1552;
+double timeTracker = System.currentTimeMillis() + 1552;
 while (System.currentTimeMillis() < timeTracker) {
     motorLeft.setPower(1.0);
     motorRight.setPower(1.0);
